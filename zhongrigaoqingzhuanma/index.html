@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中日高清转码_中日影视高清转码工具_中文电影转码下载</title>
+<meta name="description" content="中日高清转码平台提供中日影视高清转码、中文电影转码下载与字幕封装服务，支持4K降码、HEVC编码与无损音轨，快速完成高清影视转码。">
+<meta name="keywords" content="中日高清转码,中日影视高清转码工具,中文电影转码下载">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="中日高清转码_中日影视高清转码工具_中文电影转码下载">
+<meta property="og:description" content="专注中日影视高清转码与中文电影转码下载，支持HEVC软硬编码、多字幕封装与无损音轨，一键完成高清转码。">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f4bb5;
+  --brand-light:#e8f1ff;
+  --accent:#ff6a3d;
+  --neutral-900:#12161f;
+  --neutral-700:#333b4d;
+  --neutral-500:#5f6a7d;
+  --neutral-200:#dde3ee;
+  --neutral-100:#f4f7fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,22,31,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--neutral-700);
+  background:var(--white);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{color:var(--neutral-900);line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--neutral-200);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.28rem;font-weight:800;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5aa0ff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;letter-spacing:0;
+}
+nav.main{margin-left:auto;}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.45rem .78rem;border-radius:9px;color:var(--neutral-700);
+  font-weight:600;font-size:.94rem;text-decoration:none;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+nav.main a.active{background:var(--brand);color:#fff;}
+.burger{
+  display:none;margin-left:auto;background:var(--neutral-100);border:1px solid var(--neutral-200);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--neutral-900);
+}
+@media (max-width:860px){
+  .burger{display:block;}
+  nav.main{width:100%;margin-left:0;}
+  nav.main ul{
+    display:none;flex-direction:column;gap:.2rem;padding:.4rem 0 .7rem;
+    border-top:1px solid var(--neutral-200);margin-top:.5rem;
+  }
+  nav.main ul.open{display:flex;}
+  nav.main a{padding:.6rem .7rem;}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f4bb5 0%,#1f6feb 45%,#2c8cff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,106,61,.35),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.6rem,6vw,4.4rem) 0;display:grid;gap:1.6rem;grid-template-columns:1.15fr .85fr;align-items:center;}
+.hero h1{color:#fff;margin-bottom:.4em;}
+.hero p.lead{font-size:1.03rem;color:#e6f0ff;max-width:46ch;}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(255,106,61,.35);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;margin-bottom:.8rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.25rem;color:#fff;}
+.hero-stats span{font-size:.76rem;color:#d6e4ff;}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;}
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+section.alt{background:var(--neutral-100);}
+.sec-head{max-width:62ch;margin-bottom:1.6rem;}
+.sec-head p{color:var(--neutral-500);}
+.grid{display:grid;gap:1.15rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr);}.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--white);border:1px solid var(--neutral-200);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4ff;}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dbe6f8;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card h3{margin-bottom:.4em;}
+.card p{font-size:.92rem;color:var(--neutral-500);margin-bottom:.9em;}
+.tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;margin-bottom:.55rem;
+}
+.card-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;flex-wrap:wrap;font-size:.82rem;color:var(--neutral-500);}
+.like-btn,.fav-btn{
+  border:1px solid var(--neutral-200);background:var(--white);color:var(--neutral-700);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.fav-btn.faved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--neutral-200);border-radius:11px;padding:.5rem .8rem;background:#fff;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;font-family:inherit;color:var(--neutral-900);}
+.chip{
+  border:1px solid var(--neutral-200);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;font-weight:600;cursor:pointer;color:var(--neutral-700);transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-hint{display:none;padding:1rem;border-radius:11px;background:#fff4ef;color:#b5410f;border:1px dashed #ffb08f;font-size:.9rem;}
+.empty-hint.show{display:block;}
+
+/* process */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);}
+.step{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);padding:1.1rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#c9dcff;display:block;margin-bottom:.3rem;
+}
+@media (max-width:1024px){.steps{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:600px){.steps{grid-template-columns:1fr;}}
+
+/* spec table */
+.table-wrap{overflow-x:auto;border:1px solid var(--neutral-200);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem;}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--neutral-200);}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap;}
+tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#f8fbff;}
+
+/* article list */
+.news-item{display:flex;gap:1rem;background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);padding:.9rem;transition:.2s;}
+.news-item:hover{border-color:#bcd4ff;box-shadow:var(--shadow);}
+.news-item img{width:150px;height:100px;object-fit:cover;border-radius:10px;flex:0 0 auto;}
+.news-item h3{font-size:1.02rem;margin-bottom:.25em;}
+.news-item p{font-size:.88rem;color:var(--neutral-500);margin:0;}
+@media (max-width:600px){.news-item img{width:110px;height:80px;}}
+
+/* faq */
+.faq-item{border:1px solid var(--neutral-200);border-radius:var(--radius);background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--neutral-900);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--neutral-100);}
+.faq-q .ic{color:var(--brand);font-size:1.1rem;flex:0 0 auto;transition:transform .2s;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--neutral-500);margin:0;}
+
+/* about / stats */
+.stat-band{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat-band div{background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);padding:1.1rem .8rem;}
+.stat-band b{display:block;font-size:1.6rem;color:var(--brand-dark);}
+.stat-band span{font-size:.85rem;color:var(--neutral-500);}
+@media (max-width:700px){.stat-band{grid-template-columns:repeat(2,1fr);}}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#0f4bb5,#1f6feb 60%,#3d8bff);
+  border-radius:20px;color:#fff;padding:clamp(1.8rem,4vw,2.8rem);text-align:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#dce9ff;max-width:56ch;margin-inline:auto;}
+
+/* footer */
+footer.site{background:var(--neutral-900);color:#aab4c6;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+footer.site h3{color:#fff;font-size:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site a{color:#aab4c6;font-size:.9rem;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;}
+.foot-bottom{border-top:1px solid #263043;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr;}}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--neutral-900);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--neutral-200);background:#fff;color:var(--brand-dark);font-size:1.05rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+.copy-link{
+  border:1px solid var(--neutral-200);background:#fff;border-radius:11px;padding:.5rem .9rem;
+  font-size:.86rem;cursor:pointer;color:var(--neutral-700);font-family:inherit;transition:.2s;
+}
+.copy-link:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="mark">转码</span>中日高清转码</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#tools">转码方案</a></li>
+        <li><a href="#specs">参数对照</a></li>
+        <li><a href="#flow">转码流程</a></li>
+        <li><a href="#news">影片资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">中日影视高清转码 · 本地与云端双引擎</span>
+        <h1>中日高清转码，让中文电影与日系影视一次成形</h1>
+        <p class="lead">中日高清转码平台围绕中日影视高清转码工具与中文电影转码下载的实际需求，提供 HEVC 编码、字幕封装、无损音轨保留与多终端适配，从素材到成片只需一次设置。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">查看转码方案</a>
+          <a class="btn btn-ghost" href="#specs">参数对照表</a>
+        </div>
+        <p style="margin-top:1rem;font-size:.86rem;color:#d6e4ff;">更新日期：2026 年 12 月 3 日 · 支持 Windows / macOS / Linux</p>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=760&q=70" alt="用于中日高清转码测试的电影放映厅画面" width="760" height="430" loading="lazy">
+        <div class="hero-stats">
+          <div><b>4K</b><span>最高输入分辨率</span></div>
+          <div><b>HEVC</b><span>主流编码格式</span></div>
+          <div><b>3 轨</b><span>字幕同步封装</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中日影视高清转码工具与方案</h2>
+        <p>不同片源对中日高清转码的要求差异明显。下面按常见素材类型整理方案，你可以按标签筛选，也可以直接搜索片名或编码方式，页面会即时筛选结果。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="searchInput">搜索转码方案</label>
+          <input id="searchInput" type="search" placeholder="搜索方案、编码或字幕（如 HEVC / 双语字幕）">
+        </div>
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="电影">中文电影</button>
+        <button class="chip" data-tag="剧集">日剧动漫</button>
+        <button class="chip" data-tag="纪录片">纪录片</button>
+        <button class="chip" data-tag="无损">无损音轨</button>
+      </div>
+
+      <div class="empty-hint" id="emptyHint">没有找到匹配的中日高清转码方案，试试更短的关键词，例如“HEVC”或“字幕”。</div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tags="电影 无损" data-key="中文电影转码下载 hevc 双语字幕 无压缩音轨">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=640&q=70" alt="中文电影转码下载后生成的蓝光画质画面" width="640" height="360" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">中文电影</span>
+            <h3>华语院线片 HEVC 转码</h3>
+            <p>面向蓝光原盘与影院拷贝素材，保留 10bit 色深与多声道音轨，输出适合家庭影院播放的中日高清转码成片。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">♡ 喜欢 128</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影" data-key="影院拷贝 转码 高清 色彩 管理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=640&q=70" alt="电影胶片与转码时间轴的工作场景" width="640" height="360" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">影视素材</span>
+            <h3>胶片素材扫描件转码</h3>
+            <p>针对老片修复后的高码率素材，做二次压缩与色彩管理，让中文电影转码下载后的文件更小、画面层次仍然完整。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">♡ 喜欢 86</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集" data-key="日剧 动漫 剧集 批量 转码 字幕">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=640&q=70" alt="多集日系剧集批量转码任务列表界面" width="640" height="360" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">日剧动漫</span>
+            <h3>剧集批量高清转码</h3>
+            <p>一部十二集的日剧往往需要统一码率与分辨率，批量队列可一次处理全集，并自动匹配双语字幕文件与配音轨道。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">♡ 喜欢 204</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集" data-key="动画 动漫 帧率 转码 片头">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=640&q=70" alt="动画作画与高清转码帧序列对比" width="640" height="360" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">动画片源</span>
+            <h3>动漫帧率与画质保持</h3>
+            <p>动画片源多为 23.976 帧，转码时需避免帧率抖动与色带，中日高清转码工具默认启用去色带与降噪滤镜。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">♡ 喜欢 157</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片 无损" data-key="纪录片 4K HDR 转码 无损 音轨">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=640&q=70" alt="自然纪录片航拍画面对应的转码输出" width="640" height="360" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">纪录片</span>
+            <h3>4K 纪录片 HDR 转码</h3>
+            <p>风光纪录片动态范围大，转码需要保留高光细节与暗部层次，同时把音轨封装为无损格式，方便后期再剪辑。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">♡ 喜欢 112</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片 电影" data-key="纪录片 字幕 封装 双语 时间轴 校订">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="拍摄团队后期字幕校订与转码机房" width="640" height="360" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">字幕封装</span>
+            <h3>中日双语字幕封装</h3>
+            <p>把中日双语字幕以 SUP 或 ASS 形式封装进 MKV 容器，时间轴偏移可自动修正，播放器可自由切换字幕轨。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">♡ 喜欢 143</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="specs">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中日高清转码参数对照表</h2>
+        <p>参数决定了中日高清转码成片的体积与观感。下表整理了四类常见输出目标，便于按设备与带宽选择。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">中日高清转码输出参数对照</caption>
+          <thead>
+            <tr>
+              <th scope="col">输出目标</th>
+              <th scope="col">分辨率</th>
+              <th scope="col">编码与码率</th>
+              <th scope="col">音轨</th>
+              <th scope="col">适用场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>移动端轻量版</td>
+              <td>1280×720</td>
+              <td>H.264 / 约 2.5 Mbps</td>
+              <td>AAC 立体声</td>
+              <td>手机在线播放与离线缓存</td>
+            </tr>
+            <tr>
+              <td>电脑与平板版</td>
+              <td>1920×1080</td>
+              <td>HEVC / 约 6 Mbps</td>
+              <td>AAC 5.1</td>
+              <td>笔记本外接屏幕观看</td>
+            </tr>
+            <tr>
+              <td>家庭影院版</td>
+              <td>2560×1440</td>
+              <td>HEVC 10bit / 约 14 Mbps</td>
+              <td>无损多声道</td>
+              <td>投影与大屏电视</td>
+            </tr>
+            <tr>
+              <td>大屏收藏版</td>
+              <td>3840×2160</td>
+              <td>AV1 / HEVC 10bit / 约 28 Mbps</td>
+              <td>无损多声道 + 双语字幕</td>
+              <td>4K 显示器与影音收藏</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;font-size:.9rem;color:var(--neutral-500);">提示：同一条素材源，中文电影转码下载成片体积主要取决于编码格式与码率控制；若片源含高频噪点，建议先做轻量降噪再转码。</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>一次中日高清转码的四步流程</h2>
+        <p>从素材检测到成片校验，每一步都可以在本地完成，也支持云端队列并行。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>检测素材</h3>
+          <p>读取分辨率、帧率、色深与音轨结构，判断素材是否适合直接进行中日高清转码，避免二次压缩带来的画质损失。</p>
+        </div>
+        <div class="step">
+          <h3>选择模板</h3>
+          <p>按播放设备选择输出模板，分辨率与码率自动联动，字幕轨与音轨默认保留全部原始语言版本。</p>
+        </div>
+        <div class="step">
+          <h3>执行转码</h3>
+          <p>软件编码保证兼容性，硬件编码提升速度。工具会按素材分辨率自动在两种路径之间切换。</p>
+        </div>
+        <div class="step">
+          <h3>校验成片</h3>
+          <p>检查时长、音画同步与字幕时间轴，确认无误后再导出中文电影转码下载所需的标准文件。</p>
+        </div>
+      </div>
+      <div class="stat-band" style="margin-top:1.4rem;">
+        <div><b>10bit</b><span>色深保留</span></div>
+        <div><b>23.976</b><span>原始帧率保持</span></div>
+        <div><b>±0.02s</b><span>音画同步容差</span></div>
+        <div><b>多轨</b><span>字幕与配音并行</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>影视资讯与转码观察</h2>
+        <p>围绕中日影视高清转码工具的使用经验、编码趋势与观影方式，整理近期值得关注的动态。</p>
+      </div>
+      <div class="grid" style="gap:.9rem;">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1571680322279-a226e6a4cc2a?auto=format&fit=crop&w=400&q=70" alt="影院放映厅内景与高清转码输出效果" width="400" height="260" loading="lazy">
+          <div>
+            <span class="tag">行业观察</span>
+            <h3>HEVC 在大屏播放中的普及趋势</h3>
+            <p>随着大屏电视与播放器普遍支持 HEVC，同等码率下的画面细节明显优于旧编码。对中日高清转码而言，10bit 输出逐渐成为收藏版的标准配置。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=400&q=70" alt="笔记本屏幕上运行的视频编码与转码参数面板" width="400" height="260" loading="lazy">
+          <div>
+            <span class="tag">使用技巧</span>
+            <h3>字幕封装常见问题排查顺序</h3>
+            <p>字幕不同步多数源于片源帧率差异或时间轴基准不一致。建议先统一帧率，再调整字幕偏移，最后用播放器切换字幕轨确认封装结果。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=400&q=70" alt="家庭影院投影环境与4K转码影片播放" width="400" height="260" loading="lazy">
+          <div>
+            <span class="tag">观影方式</span>
+            <h3>家庭影院片库的码率取舍</h3>
+            <p>投影环境对暗部细节要求更高，盲目追求低码率会让画面出现色块。收藏版建议预留足够码率，并在转码后与原始素材逐段比对。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=400&q=70" alt="多台设备同步显示的中文电影转码下载成片" width="400" height="260" loading="lazy">
+          <div>
+            <span class="tag">设备适配</span>
+            <h3>一套片源如何适配多种终端</h3>
+            <p>同一份中日高清转码母版可导出多个目标版本，移动端与电视端各自使用最合适的码率。批量队列让多规格输出一次完成。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于中日高清转码工具、中文电影转码下载与播放兼容性，这里汇总了使用中最常被问到的问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么转码后画面出现色带？<span class="ic">+</span></button>
+          <div class="faq-a"><p>色带通常出现在渐变区域，例如天空、暗部与动画背景。建议开启去色带滤镜，保留 10bit 色深，并把码率提高一档；如果是原始素材本身就有色带，可在转码前做轻度抖动处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中日双语字幕可以同时保留吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>可以。把两套字幕分别作为独立字幕轨封装进容器，播放器即可切换；也可以把中文字幕与日文字幕合成为一条双行字幕轨，依赖播放器对 ASS 样式的支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">软件编码与硬件编码该怎么选？<span class="ic">+</span></button>
+          <div class="faq-a"><p>追求画质与压缩效率时优先软件编码，适合收藏版与需要重复利用的母版；对速度要求高、需要批量输出的场景可选硬件编码。常见做法是先用硬件编码预览，再用软件编码导出正式版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">转码会损失多少画质？<span class="ic">+</span></button>
+          <div class="faq-a"><p>取决于源素材与输出码率。若源素材已是有损压缩文件，再做高压缩转码会产生累积损失。建议保留一份原始素材作为母版，日常使用版本单独导出，避免多次反复压缩。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中文电影转码下载后播放卡顿怎么办？<span class="ic">+</span></button>
+          <div class="faq-a"><p>先确认播放设备是否支持该编码与色深，再检查存储介质读取速度。若设备硬件解码能力有限，可改用较低的码率档位或 H.264 编码版本，画面观感差异在移动端通常不明显。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于中日高清转码</h2>
+        <p>我们专注影视后期中的编码与封装环节，围绕中日高清转码持续打磨工具与流程，让复杂的参数选择变得清晰可控。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <h3>为什么做这件事</h3>
+          <p>影视爱好者与后期从业者经常面对同样的困扰：素材来源不同、帧率不同、字幕版本不同，一次转码往往要试错好几轮。我们把中日影视高清转码工具中反复出现的判断过程整理成默认模板，让常见场景一次就能得到稳定结果。</p>
+          <p>在本站，你可以按素材类型查找方案，对照参数表选择输出目标，也可以查看字幕封装与音轨保留的实践经验。所有建议都围绕一个目标：在可控的码率下，把画面与声音完整地带到观众面前。</p>
+          <h3>我们提供的支持</h3>
+          <p>包括转码参数咨询、字幕封装问题排查以及多终端适配建议。对于需要长期维护片库的用户，我们也提供批量队列设置思路，让中文电影转码下载与收藏整理变成可持续的日常流程。</p>
+        </div>
+        <div>
+          <h3>内容原则</h3>
+          <p>参数对照表中的码率区间来自常见设备的播放能力，实际数值需要结合素材复杂度微调。任何编码建议都以可验证的观感为准：转码完成后与原始素材逐段比对，确认细节、色彩与音画同步没有被牺牲。</p>
+          <p>我们也提醒，转码素材应当来自合法授权渠道。工具只解决技术问题，版权与内容合规需要每一位使用者自行把握。</p>
+          <h3>快速反馈</h3>
+          <p>如果你在某个片源上遇到难以解决的色带、音画不同步或字幕错位问题，可以复制本页链接分享给同事一起排查，也可以在评论区留言描述参数与片源特征。</p>
+          <button class="copy-link" type="button" id="copyLink">🔗 复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把片源交给一次靠谱的中日高清转码</h2>
+        <p>从参数检测到成片校验，围绕中文电影转码下载与日系剧集封装的实际流程，先看清素材，再决定码率，最后用播放器确认结果。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1rem;">
+          <a class="btn btn-primary" href="#tools">重新挑选方案</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>中日高清转码</h3>
+        <p style="font-size:.9rem;">专注中日影视高清转码与中文电影转码下载，提供 HEVC 编码、字幕封装、音轨保留与多终端适配方案，帮助你把片源稳定地带到屏幕上。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#tools">转码方案</a></li>
+          <li><a href="#specs">参数对照</a></li>
+          <li><a href="#flow">转码流程</a></li>
+          <li><a href="#news">影片资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用入口</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#home">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中日高清转码 · 页面更新于 2026 年 12 3 日</span>
+      <span>素材请使用合法授权片源</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中日高清转码",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"中日高清转码平台提供中日影视高清转码、中文电影转码下载与字幕封装服务，支持4K降码、HEVC编码与无损音轨。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中日高清转码",
+    "description":"专注中日影视高清转码工具与中文电影转码下载方案。"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/#tools?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"为什么转码后画面出现色带？","acceptedAnswer":{"@type":"Answer","text":"色带通常出现在渐变区域，建议开启去色带滤镜、保留10bit色深并提高一档码率。"}},
+    {"@type":"Question","name":"中日双语字幕可以同时保留吗？","acceptedAnswer":{"@type":"Answer","text":"可以把两套字幕作为独立字幕轨封装进容器，也可以合成为一条双行字幕轨。"}},
+    {"@type":"Question","name":"软件编码与硬件编码该怎么选？","acceptedAnswer":{"@type":"Answer","text":"追求画质与压缩效率优先软件编码，对速度要求高的批量输出可选硬件编码。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navList=document.querySelector('nav.main ul');
+  burger.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞与收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var liked=like.classList.toggle('liked');
+      var num=parseInt(like.textContent.replace(/[^0-9]/g,''),10)||0;
+      num=liked?num+1:num-1;
+      like.textContent=(liked?'♥ 已喜欢 ':'♡ 喜欢 ')+num;
+      showToast(liked?'已添加到喜欢':'已取消喜欢');
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var on=fav.classList.toggle('faved');
+      fav.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏该方案':'已取消收藏');
+    }
+  });
+
+  /* 关键词搜索 + 标签筛选 */
+  var input=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var empty=document.getElementById('emptyHint');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var tagOK=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var qOK=(q==='')||key.toLowerCase().indexOf(q)>-1;
+      var ok=tagOK&&qOK;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可分享给同事');},function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制，可分享给同事');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop=document.getElementById('toTop');
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('nav.main a');
+  function onScroll(){
+    toTop.classList.toggle('show',window.scrollY>420);
+    var pos=window.scrollY+120;
+    var current='home';
+    sections.forEach(function(s){
+      if(s.offsetTop<=pos)current=s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
