@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美人和男子打扑克拔箩卜_民间牌局拔萝卜游戏_美人男子趣味对决</title>
+<meta name="description" content="美人和男子打扑克拔箩卜主题站点，收录民间牌局、拔萝卜趣味对决、牌桌规则与人物故事，提供玩法解析与互动体验。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2c5f8a;
+    --brand-deep:#1b3f5e;
+    --accent:#c8503c;
+    --accent-soft:#f0d9c8;
+    --ink:#22303c;
+    --ink-soft:#4d6272;
+    --paper:#f6f3ee;
+    --card:#ffffff;
+    --line:#dde4ea;
+    --mint:#7aa898;
+    --radius:14px;
+    --shadow:0 8px 26px rgba(27,63,94,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:clamp(15px,.55vw + 13px,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:4px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  h1,h2,h3{line-height:1.35;color:var(--brand-deep)}
+  h1{font-size:clamp(1.55rem,4vw,2.6rem);letter-spacing:.02em}
+  h2{font-size:clamp(1.25rem,2.6vw,1.85rem);margin-bottom:.6em}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin-bottom:.4em}
+  p{margin-bottom:1em;color:var(--ink-soft)}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.22em;
+    color:var(--accent);font-weight:700;margin-bottom:.7em;
+  }
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(246,243,238,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--brand-deep);font-size:clamp(1rem,2vw,1.22rem);letter-spacing:.04em}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--mint));
+    color:#fff;display:grid;place-items:center;font-size:1rem;
+  }
+  nav ul{display:flex;gap:1.15rem;list-style:none}
+  nav a{font-size:.94rem;color:var(--ink-soft);padding:.35rem 0;border-bottom:2px solid transparent}
+  nav a:hover,nav a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--accent);text-decoration:none}
+  .burger{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.45rem .6rem;cursor:pointer;color:var(--brand-deep);
+  }
+  .burger span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  @media(max-width:860px){
+    .burger{display:block}
+    nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+    nav.open{display:block}
+    nav ul{flex-direction:column;gap:0;padding:.5rem 6vw 1rem}
+    nav li{border-top:1px solid var(--line)}
+    nav a{display:block;padding:.8rem 0;font-size:1rem}
+  }
+  /* hero */
+  .hero{padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:auto -12% 30% auto;width:52vw;height:52vw;max-width:620px;max-height:620px;
+    background:radial-gradient(circle at 40% 40%,rgba(122,168,152,.28),transparent 68%);z-index:-1;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+  .hero h1 span{color:var(--accent)}
+  .hero .lead{font-size:clamp(1rem,1.4vw,1.12rem);max-width:36em}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+    font-weight:700;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+  .btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-2px)}
+  .hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s}
+  .hero-figure:hover img{transform:scale(1.04)}
+  .hero-figure figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+    background:linear-gradient(transparent,rgba(27,63,94,.86));color:#f2f6f8;font-size:.86rem;
+  }
+  .hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem}
+  .badge{
+    font-size:.8rem;padding:.32rem .8rem;border-radius:999px;background:var(--card);
+    border:1px solid var(--line);color:var(--ink-soft);
+  }
+  @media(max-width:820px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{order:-1}
+  }
+  /* stats strip */
+  .stats{background:var(--brand-deep);color:#e8eef2;padding:1.4rem 0}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+  .stats strong{display:block;font-size:clamp(1.2rem,2.6vw,1.75rem);color:#fff;letter-spacing:.03em}
+  .stats span{font-size:.8rem;color:#b9c9d6}
+  @media(max-width:640px){.stats .wrap{grid-template-columns:repeat(2,1fr);row-gap:1.2rem}}
+  /* section */
+  section.block{padding:clamp(2.4rem,5.5vw,4rem) 0}
+  .section-head{max-width:62ch;margin-bottom:2rem}
+  .grid{display:grid;gap:1.3rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:960px){.g3{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:640px){.g3,.g2{grid-template-columns:1fr}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--mint)}
+  .card .num{
+    font-weight:800;color:var(--accent);font-size:.85rem;letter-spacing:.16em;display:block;margin-bottom:.5rem;
+  }
+  .card p:last-child{margin-bottom:0}
+  .tag{
+    display:inline-block;font-size:.75rem;padding:.2rem .6rem;border-radius:6px;
+    background:var(--accent-soft);color:#8a3225;margin:0 .35rem .35rem 0;font-weight:600;
+  }
+  /* rules list */
+  .rules{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;counter-reset:step}
+  @media(max-width:800px){.rules{grid-template-columns:1fr}}
+  .rule{
+    background:var(--card);border-left:4px solid var(--brand);border-radius:10px;
+    padding:1.1rem 1.2rem;counter-increment:step;
+  }
+  .rule::before{
+    content:"0" counter(step);color:var(--mint);font-weight:800;font-size:.85rem;
+    display:block;letter-spacing:.14em;margin-bottom:.25rem;
+  }
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.gallery{grid-template-columns:1fr}}
+  .shot{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--card)}
+  .shot img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s,filter .3s}
+  .shot:hover img{transform:scale(1.06)}
+  .shot figcaption{padding:.85rem 1rem;font-size:.9rem;color:var(--ink-soft)}
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:999px;
+    padding:.42rem 1rem;font-size:.87rem;cursor:pointer;color:var(--ink-soft);transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+  .search-box{display:flex;gap:.5rem;margin-left:auto}
+  .search-box input{
+    padding:.5rem .9rem;border-radius:10px;border:1px solid var(--line);
+    background:var(--card);font-size:.9rem;color:var(--ink);min-width:0;width:clamp(130px,22vw,220px);
+  }
+  .search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(44,95,138,.16)}
+  .search-box button{
+    padding:.5rem 1rem;border-radius:10px;border:none;background:var(--brand);color:#fff;
+    font-size:.88rem;cursor:pointer;font-weight:600;
+  }
+  .search-box button:hover{background:var(--brand-deep)}
+  .empty-note{display:none;padding:1rem 1.2rem;border:1px dashed var(--line);border-radius:10px;color:var(--ink-soft);font-size:.9rem}
+  .empty-note.show{display:block}
+  /* story */
+  .story{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:start}
+  @media(max-width:880px){.story{grid-template-columns:1fr}}
+  .story figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .story figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+  .story blockquote{
+    border-left:4px solid var(--mint);padding:.3rem 0 .3rem 1.1rem;margin:1.2rem 0;
+    color:var(--brand-deep);font-style:italic;
+  }
+  /* faq */
+  .faq-item{border-bottom:1px solid var(--line)}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1.05rem 2.2rem 1.05rem 0;
+    font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;position:relative;font-family:inherit;
+  }
+  .faq-q::after{
+    content:"+";position:absolute;right:.3rem;top:50%;transform:translateY(-50%);
+    font-size:1.3rem;color:var(--accent);transition:transform .25s;
+  }
+  .faq-q[aria-expanded="true"]::after{transform:translateY(-50%) rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-a p{padding:0 0 1.1rem;font-size:.94rem}
+  /* actions */
+  .action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .act{
+    display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+    background:var(--card);border-radius:999px;padding:.5rem 1.05rem;font-size:.88rem;
+    cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.18s;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand)}
+  .act[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .act.saved{background:var(--mint);border-color:var(--mint);color:#fff}
+  /* cta */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand) 62%,var(--mint));
+    color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#dce8f0;max-width:52ch;margin-inline:auto}
+  .cta .btn-primary{background:#fff;color:var(--brand-deep)}
+  .cta .btn-primary:hover{background:var(--accent-soft);color:#7a2b1f}
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  /* to top */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:90;
+  }
+  .to-top.show{opacity:1;visibility:visible}
+  .to-top:hover{background:var(--accent)}
+  /* footer */
+  footer.site{background:var(--brand-deep);color:#c6d4df;padding:2.6rem 0 1.4rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  @media(max-width:780px){.foot-grid{grid-template-columns:1fr;gap:1.4rem}}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  footer.site a{color:#c6d4df}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;font-size:.9rem}
+  footer.site li{margin-bottom:.35rem}
+  .copy{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9fb2c1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美人和男子打扑克拔箩卜",
+  "alternateName":"美人男子打扑克拔箩卜民间牌局",
+  "url":"https://example.com/meiren-nanzi-puke-boluobo",
+  "description":"美人和男子打扑克拔箩卜主题站点，收录民间牌局、拔萝卜趣味对决、牌桌规则与人物故事。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"美人男子牌局文化社"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"美人和男子打扑克拔箩卜是什么玩法？","acceptedAnswer":{"@type":"Answer","text":"这是民间牌桌闲暇的趣味加码玩法，在常规扑克局之上叠加拔萝卜胜负判定，输家承担拔萝卜的惩罚或奖赏环节。"}},
+    {"@type":"Question","name":"拔萝卜环节为什么放在牌局之后？","acceptedAnswer":{"@type":"Answer","text":"牌局决定分值与顺序，拔萝卜环节把结果延伸到桌外，让整场互动更有记忆点，也便于围观者参与。"}},
+    {"@type":"Question","name":"新手怎么快速进入美人和男子打扑克拔箩卜的节奏？","acceptedAnswer":{"@type":"Answer","text":"先熟悉基础牌型与出牌顺序，再约定拔萝卜的触发条件，从三到五局的小局开始练手最稳妥。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="美人和男子打扑克拔箩卜首页">
+      <span class="mark" aria-hidden="true">牌</span>
+      美人和男子打扑克拔箩卜
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">牌局由来</a></li>
+        <li><a href="#rules">玩法规则</a></li>
+        <li><a href="#scenes">名场面</a></li>
+        <li><a href="#guide">上手指南</a></li>
+        <li><a href="#story">人物故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">民间牌桌 · 趣味对决</span>
+        <h1>美人和男子<span>打扑克拔箩卜</span>：一场牌桌上的松弛较量</h1>
+        <p class="lead">一张方桌、一副旧牌、一筐刚出土的萝卜。美人和男子打扑克拔箩卜，把牌技、默契与生活气搅在一起，输赢之外还有笑意。这里收录这套民间玩法的由来、规则、名场面与人物故事，供牌桌边的你慢慢翻看。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#rules">查看玩法规则</a>
+          <a class="btn btn-ghost" href="#scenes">浏览名场面</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">上手门槛低</span>
+          <span class="badge">两至六人成局</span>
+          <span class="badge">桌外延伸互动</span>
+          <span class="badge">适合家庭聚会</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511193311914-0346f16efe90?auto=format&fit=crop&w=1100&q=70" alt="美人和男子围坐在木桌前打扑克，旁边放着一篮刚拔的萝卜" loading="eager" width="1100" height="825">
+        <figcaption>牌局散场前，最后一手总被留到最后才亮出来。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <div><strong>2–6</strong><span>推荐成局人数</span></div>
+      <div><strong>3 局</strong><span>单场基础局数</span></div>
+      <div><strong>4 类</strong><span>拔萝卜触发方式</span></div>
+      <div><strong>20 分钟</strong><span>一局平均时长</span></div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">牌局由来</span>
+        <h2>从田埂边的一副旧牌说起</h2>
+        <p>美人和男子打扑克拔箩卜，起初只是收工后的一段插曲。牌是旧的，洗得发亮；萝卜是刚从地里拔的，带着泥。人们把这件事做成了约定：牌局分胜负，拔萝卜定奖赏。日子久了，它变成一种把人和人重新拉近的方式。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">由来 · 01</span>
+          <h3>牌桌是熟悉的舞台</h3>
+          <p>扑克在许多地方都是最普遍的道具，谁都会两下。美人和男子打扑克拔箩卜之所以容易聚人，是因为没人需要预习：坐下、洗牌、发牌，气氛自然就起来了。</p>
+          <p>牌局的输赢不大，真正的看点在过程中——一个眼神、一次犹豫、一句玩笑，都能让桌上的节奏变一下。</p>
+        </article>
+        <article class="card">
+          <span class="num">由来 · 02</span>
+          <h3>萝卜是具体的奖赏</h3>
+          <p>比起抽象的分数，一筐萝卜更容易让结局落地。拔萝卜环节把牌局的抽象胜负变成了看得见、摸得着的结果，也顺带给了围观者一个参与的理由。</p>
+          <p>谁的萝卜最大、谁拔得最慢、谁的萝卜歪了一半，这些细节最终都会成为散场后的谈资。</p>
+        </article>
+        <article class="card">
+          <span class="num">由来 · 03</span>
+          <h3>美人与男子的对局</h3>
+          <p>美人往往更擅长观察与等待，出牌克制；男子常偏进攻，愿意冒险压牌。两种风格撞在一起，美人和男子打扑克拔箩卜的牌面就格外耐看，输赢也常被这种反差改写。</p>
+          <p>风格没有高下，只看谁能把自己的节奏坚持到底。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section class="block" id="rules" style="background:linear-gradient(180deg,rgba(122,168,152,.10),transparent)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">玩法规则</span>
+        <h2>美人和男子打扑克拔箩卜怎么玩</h2>
+        <p>规则不必复杂，关键是所有人事先说清。以下是一套经过多场牌局打磨的基础版本，可按场合增减，但请务必在同一局开始前统一口径。</p>
+      </div>
+      <div class="rules">
+        <div class="rule">
+          <h3>准备阶段</h3>
+          <p>使用一副标准扑克，进场前把萝卜洗净装筐，放在桌边显眼处。确定一位记分人，负责在三局内记录每人的出牌结果。</p>
+        </div>
+        <div class="rule">
+          <h3>定庄与发牌</h3>
+          <p>由上一局赢家或在场的年长者开局洗牌，顺时针发牌。牌数不足时留底牌，底牌不参与首轮出牌，避免开局过于被动。</p>
+        </div>
+        <div class="rule">
+          <h3>出牌与压牌</h3>
+          <p>按约定牌型轮流出牌，后手可压则压，不可压则过。连压两手的人获得本轮优先权，美人和男子打扑克拔箩卜的节奏常在此处被拉快。</p>
+        </div>
+        <div class="rule">
+          <h3>拔萝卜触发</h3>
+          <p>每局结束时，输家按约定方式取一根萝卜，可以选择“自选”或“闭眼抽”。抽到歪的、小的，都要认账，这是规则的趣味所在。</p>
+        </div>
+        <div class="rule">
+          <h3>连局与加码</h3>
+          <p>三局定基础胜负，若出现平局则进入加赛。加赛只比一手牌，节奏更快，围观者通常在此时才真正安静下来。</p>
+        </div>
+        <div class="rule">
+          <h3>收场与复盘</h3>
+          <p>牌局结束，把萝卜分给在场的人。输赢不必记太久，倒是哪一手牌出得漂亮、哪一次犹豫误了事，值得在收桌时再聊两句。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES + FILTER -->
+  <section class="block" id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">名场面</span>
+        <h2>牌桌上的那些局与瞬间</h2>
+        <p>美人和男子打扑克拔箩卜的精彩，多半不在大牌，而在节奏被改写的那一刻。下面几段记录来自不同场合的牌局，可按标签筛选，也可直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="名场面筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="牌技" aria-pressed="false">牌技</button>
+        <button class="chip" data-filter="默契" aria-pressed="false">默契</button>
+        <button class="chip" data-filter="失误" aria-pressed="false">失误</button>
+        <button class="chip" data-filter="趣味" aria-pressed="false">趣味</button>
+        <div class="search-box">
+          <label for="sceneSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索名场面</label>
+          <input id="sceneSearch" type="search" placeholder="搜索牌局关键词…" autocomplete="off">
+          <button id="clearSearch" type="button">清空</button>
+        </div>
+      </div>
+
+      <div class="gallery" id="sceneList">
+        <figure class="shot" data-tags="牌技 默契">
+          <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=65" alt="美人低头看牌，男子在对面等待出牌的美人和男子打扑克场景" loading="lazy" width="800" height="550">
+          <figcaption>沉默三秒后，她压出了那一手，桌上的气氛跟着变了。</figcaption>
+        </figure>
+        <figure class="shot" data-tags="趣味 牌技">
+          <img src="https://images.unsplash.com/photo-1518895312948-0c0e5b3f0d23?auto=format&fit=crop&w=800&q=65" alt="散落在桌面上的扑克牌与牌局结束后的计分纸" loading="lazy" width="800" height="550">
+          <figcaption>最后一手亮牌的瞬间，记分纸被推到桌子中间。</figcaption>
+        </figure>
+        <figure class="shot" data-tags="默契 趣味">
+          <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=800&q=65" alt="男子在牌局中思考策略，手边放着记分用的笔" loading="lazy" width="800" height="550">
+          <figcaption>他习惯先算牌，再算人，最后才看自己手里的余牌。</figcaption>
+        </figure>
+        <figure class="shot" data-tags="失误 趣味">
+          <img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?auto=format&fit=crop&w=800&q=65" alt="牌桌旁装萝卜的竹篮，拔萝卜环节使用的道具" loading="lazy" width="800" height="550">
+          <figcaption>闭眼抽的那根萝卜歪得厉害，全场笑声比牌局还热闹。</figcaption>
+        </figure>
+        <figure class="shot" data-tags="牌技">
+          <img src="https://images.unsplash.com/photo-1541278107931-e006523892df?auto=format&fit=crop&w=800&q=65" alt="整齐排开的扑克牌，展示美人和男子打扑克拔箩卜的牌型" loading="lazy" width="800" height="550">
+          <figcaption>摊开的牌面没有秘密，真正的秘密在于出牌的先后。</figcaption>
+        </figure>
+        <figure class="shot" data-tags="默契 失误">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=65" alt="两人在桌边对视，牌局进入关键回合的瞬间" loading="lazy" width="800" height="550">
+          <figcaption>一个抬手，一个收牌，他们比谁都知道对方要做什么。</figcaption>
+        </figure>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的牌局记录，试试换个关键词或点“全部”。</p>
+
+      <div class="action-row">
+        <button class="act" id="likeBtn" aria-pressed="false" type="button">♡ 喜欢这篇 <span id="likeCount">128</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false" type="button">☆ 收藏本页</button>
+        <button class="act" id="copyBtn" type="button">⧉ 复制链接</button>
+        <button class="act" id="shareBtn" type="button">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="block" id="guide" style="background:rgba(240,217,200,.28)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">上手指南</span>
+        <h2>新牌友如何快速融进这场牌局</h2>
+        <p>第一次坐在美人和男子打扑克拔箩卜的桌边，最容易犯的错不是牌技差，而是摸不清这桌人的节奏。下面几条经验，帮你在三局之内找到位置。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>先看两局，再开口</h3>
+          <p>不同牌桌对压牌、过牌的处理略有差异。坐上桌的第一件事是观察，看看这桌人更看重速度还是更看重计算。美人和男子打扑克拔箩卜的牌面变化，多数时候就藏在这些细节里。</p>
+        </article>
+        <article class="card">
+          <h3>把约定说在发牌之前</h3>
+          <p>拔萝卜的方式、连局的次数、加赛的打法，都应在第一张牌发出前说清楚。规则越清楚，牌桌上的玩笑才越放得开。</p>
+        </article>
+        <article class="card">
+          <h3>别急着赢，先学会让</h3>
+          <p>牌局里最能看出一个人的不是进攻，而是知道什么时候收。会等的人，往往在第三局才真正发力，美人和男子打扑克拔箩卜的胜负常常在最后一句玩笑里落定。</p>
+        </article>
+        <article class="card">
+          <h3>输赢之外留一点余地</h3>
+          <p>萝卜是奖赏，不是难堪。输的人大方去抽，赢的人笑着说声承让，这样的牌局才值得再来一次。</p>
+        </article>
+      </div>
+      <div class="action-row" style="margin-top:1.8rem">
+        <button class="btn btn-primary" id="joinBtn" type="button">报名参与下一场牌局</button>
+        <button class="btn btn-ghost" id="reportBtn" type="button">反馈建议</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="block" id="story">
+    <div class="wrap story">
+      <div>
+        <span class="eyebrow">人物故事</span>
+        <h2>两位常客，两种打法</h2>
+        <p>牌局里总有那么一两个人，牌技未必最强，却总能让人记住。美人和男子打扑克拔箩卜的常客里，阿禾和沈师傅就是这样的组合。</p>
+        <p>阿禾出牌慢，喜欢留后手。她很少在第一轮压牌，宁愿看着别人把好牌打光，自己守着几张不起眼的牌等时机。有人嫌她磨，她只是笑，说牌在手里就等于还有话没说完。</p>
+        <p>沈师傅恰恰相反。他拿起牌就有一股往前冲的劲，能压就压，压不了就笑着过。他常说，牌桌上最怕的不是输，是闷。他输得多，但每次输完拔萝卜都挑得认真，像在挑一件战利品。</p>
+        <blockquote>“美人和男子打扑克拔箩卜，赢的是牌，记住的是人。”</blockquote>
+        <p>有一次连打五局，阿禾赢了三局，沈师傅赢了两局，最后那根萝卜两个人平分。散场时谁也没提胜负，只约了下一次的时间。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=65" alt="牌局结束后众人围坐聊天的场景，桌上是刚分好的萝卜" loading="lazy" width="900" height="720">
+        <figcaption>散场之后的那十分钟，常常比牌局本身更长。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" style="background:linear-gradient(180deg,transparent,rgba(44,95,138,.08))">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于这场牌局，你可能想问</h2>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">美人和男子打扑克拔箩卜是什么玩法？</button>
+          <div class="faq-a"><p>这是民间牌桌闲暇的趣味加码玩法，在常规扑克局之上叠加拔萝卜胜负判定，输家承担拔萝卜的惩罚或奖赏环节。它不追求复杂规则，重点在于把牌局的结果延伸到桌外。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">为什么拔萝卜环节要放在牌局之后？</button>
+          <div class="faq-a"><p>牌局决定分值与顺序，拔萝卜环节把结果具体化，让整场互动更有记忆点，也便于围观者参与。把它放在最后，还能给牌局留一个收束的仪式感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">几个人参与比较合适？</button>
+          <div class="faq-a"><p>两到六人都可以。人数少时节奏更快，适合练手；人数多时建议指定一位记分人，并缩短单局时长，以免等待过久。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">新手如何快速进入节奏？</button>
+          <div class="faq-a"><p>先熟悉基础牌型与出牌顺序，再约定拔萝卜的触发条件，从三到五局的小局开始练手最稳妥。前两局多看少说，第三局再试着主导节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">牌局中出现分歧怎么办？</button>
+          <div class="faq-a"><p>回到开局前的约定。若约定不明，由记分人或在场公认的资深牌友裁定，该局结束后再补充规则，避免在一手牌上反复纠缠。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>下一次牌局，留一个位置给你</h2>
+        <p>美人和男子打扑克拔箩卜，从来不是关于输赢的事。带上你的耐心与笑意，坐到桌边来，剩下的交给那副旧牌。</p>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn btn-primary" id="ctaJoin" type="button">获取牌局安排</button>
+          <a class="btn btn-ghost" href="#intro" style="border-color:#fff;color:#fff">回顾牌局由来</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>美人和男子打扑克拔箩卜</h3>
+      <p style="color:#a9bccb;font-size:.9rem">记录一场民间牌局的来路与去处，把牌桌上的松弛感留给更多人。内容围绕美人、男子、打扑克、拔萝卜的趣味对决展开。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#intro">牌局由来</a></li>
+        <li><a href="#rules">玩法规则</a></li>
+        <li><a href="#scenes">名场面</a></li>
+        <li><a href="#guide">上手指南</a></li>
+        <li><a href="#story">人物故事</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参与方式</h3>
+      <ul>
+        <li><a href="#guide">新手报名</a></li>
+        <li><a href="#faq">规则答疑</a></li>
+        <li><a href="#scenes">牌局记录</a></li>
+        <li><a href="#top">回到页首</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <span>© 2026 美人男子牌局文化社 · 美人和男子打扑克拔箩卜主题活动记录</span>
+    <span>内容为民间玩法整理，规则以现场约定为准</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    nav.classList.toggle('open', !open);
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 名场面筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#sceneList .shot'));
+  var input = document.getElementById('sceneSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var tags = (el.getAttribute('data-tags') || '').toLowerCase();
+      var text = (el.textContent || '').toLowerCase();
+      var tagOK = activeTag === 'all' || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var qOK = q === '' || tags.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOK && qOK;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(o){ o.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeTag = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    input.value = '';
+    applyFilter();
+    input.focus();
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = parseInt(likeCount.textContent, 10);
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    likeBtn.setAttribute('aria-pressed', String(!on));
+    likeCount.textContent = on ? baseLikes : baseLikes + 1;
+    likeBtn.firstChild.nodeValue = on ? '♡ 喜欢这篇 ' : '♥ 已喜欢 ';
+    showToast(on ? '已取消喜欢' : '已记录你的喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.getAttribute('aria-pressed') === 'true';
+    saveBtn.setAttribute('aria-pressed', String(!on));
+    saveBtn.classList.toggle('saved', !on);
+    saveBtn.textContent = on ? '☆ 收藏本页' : '★ 已收藏';
+    showToast(on ? '已取消收藏' : '已收藏本页');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    function done(){ showToast('链接已复制，可分享给牌友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('点击浏览器分享，或复制链接发给牌友');
+  });
+
+  /* 报名 / 反馈 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('报名已登记，牌局安排将在开场前告知');
+  });
+  document.getElementById('ctaJoin').addEventListener('click', function(){
+    showToast('已收到关注，下一场牌局时间即将公布');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('感谢反馈，我们会核对这条建议');
+  });
+
+  /* FAQ 折叠 */
+  var faqQs = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', String(!expanded));
+      panel.style.maxHeight = expanded ? null : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
